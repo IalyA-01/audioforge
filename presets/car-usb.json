@@ -1,0 +1,11 @@
+{
+  "name": "Car / USB",
+  "format": "mp3",
+  "mode": "cbr",
+  "bitrate_kbps": 256,
+  "sample_rate": 44100,
+  "channels": 2,
+  "id3_version": 3,
+  "cover_max_px": 500,
+  "filename_safe": true
+}

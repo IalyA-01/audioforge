@@ -1,0 +1,9 @@
+{
+  "name": "Small size",
+  "format": "opus",
+  "mode": "cbr",
+  "bitrate_kbps": 96,
+  "keep_tags": true,
+  "keep_cover": true,
+  "filename_safe": false
+}

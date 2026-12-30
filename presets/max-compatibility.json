@@ -1,0 +1,10 @@
+{
+  "name": "Max compatibility",
+  "format": "mp3",
+  "mode": "cbr",
+  "bitrate_kbps": 320,
+  "keep_tags": true,
+  "keep_cover": true,
+  "id3_version": 3,
+  "filename_safe": false
+}

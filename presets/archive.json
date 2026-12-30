@@ -1,0 +1,11 @@
+{
+  "name": "Archive",
+  "format": "flac",
+  "mode": "lossless",
+  "sample_rate": null,
+  "channels": null,
+  "keep_tags": true,
+  "keep_cover": true,
+  "compression_level": 8,
+  "filename_safe": false
+}
