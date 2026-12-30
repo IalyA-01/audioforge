@@ -43,6 +43,19 @@ class NamingSettings:
 
 
 @dataclass
+class Preset:
+    name: str
+    conversion: ConvertSettings
+    naming: NamingSettings | None = None
+    builtin: bool = False
+    source: Path | None = None
+
+    def __post_init__(self) -> None:
+        if self.naming is None:
+            self.naming = NamingSettings()
+
+
+@dataclass
 class Job:
     id: str
     source: AudioInfo
